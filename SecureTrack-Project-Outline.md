@@ -14,7 +14,7 @@ Many individuals lack visibility into their personal cybersecurity risk. Users c
 
 ## 3. Platform
 
-The application will be developed primarily for the Android platform using Android Studio and the Android SDK. Android was selected due to its widespread use and compatibility with various devices, making it an ideal platform for reaching a broad audience.
+The application was developed for the Android platform using Android Studio and the Android SDK. Android was selected due to its widespread use and compatibility with various devices, making it an ideal platform for reaching a broad audience.
 
 ---
 
@@ -25,20 +25,22 @@ The application will be developed primarily for the Android platform using Andro
 - User input forms for security-related questions
 - Display screens for risk results and recommendations  
 
-### Back-End (Conceptual for now):
-- Cloud-based data storage (future implementation)
-- Potential API integration for security-related data (future enhancement)
-- Local storage for initial prototype functionality  
+### Back-End (Current Implementation and Future Plans):
+- Local processing of user responses and scoring logic
+- Potential cloud-based data storage (future implementation)
+- Potential API integration for security-related insights (future enhancement)
 
 ---
 
 ## 5. Functionality
 
-The core functionality of SecureTrack will include:
+The core functionality of SecureTrack includes:
 - User input of security habits (password usage, 2FA, etc.)
 - Risk evaluation based on user responses  
-- Display a security risk score (low, medium, high)  
+- Display of a security risk score (Low, Medium, High)  
 - Navigation between screens using Android activities  
+- Restart assessment functionality  
+- Share results functionality  
 
 ---
 
@@ -49,13 +51,16 @@ The core functionality of SecureTrack will include:
 - "Start Assessment" button  
 
 ### Screen 2: Questionnaire Screen
-- Series of questions (Yes/No or multiple choice)  
+- Series of questions (Yes/No format)  
 - Input fields for user responses  
+- Scrollable layout for usability  
 
 ### Screen 3: Results Screen
 - Display risk score  
 - Show recommended actions  
+- Color-coded feedback (Low, Medium, High)  
 - Option to restart assessment  
+- Option to share results  
 
 ### Screen 4 (Optional Future): History / Tracking
 - View past results  
@@ -67,10 +72,68 @@ The core functionality of SecureTrack will include:
 
 ### Short-Term Goals:
 - Set up development environment (Android Studio, SDK)  
-- Build basic UI and navigation  
+- Build UI and navigation  
 - Implement questionnaire and scoring logic  
 
 ### Long-Term Goals:
-- Integrate cloud-based storage  
+- Integrate data storage (SQLite or SharedPreferences)  
 - Expand features and improve UI/UX  
-- Add real-time security insights (future enhancement)  
+- Add real-time security insights  
+- Implement background reminders (WorkManager)
+
+---
+
+## 8. Version Changelog
+
+### Version 1 (Modules 1–3)
+- Created initial project outline
+- Defined app purpose and core features
+- Designed basic screen structure
+
+### Version 2 (Module 5)
+- Refined UI flow and navigation
+- Expanded data storage considerations
+- Improved structure and documentation
+
+### Version 3 (Final – Module 8)
+- Developed full multi-screen Android application
+- Implemented questionnaire and scoring logic
+- Added input validation
+- Finalized UI design and user experience
+- Added share functionality
+
+### Future Enhancements
+- Data storage (SQLite or SharedPreferences)
+- Background reminders (WorkManager)
+- API integration
+- Kotlin migration
+
+---
+
+## 9. Final Implementation Summary (Module 8)
+
+The SecureTrack application was successfully developed as a working Android prototype. The app includes a fully functional user interface, questionnaire system, and risk evaluation logic.
+
+Key completed features:
+- Multi-screen navigation (Welcome, Questionnaire, Results)
+- User input handling using RadioGroups
+- Risk scoring system based on user responses
+- Color-coded results display (Low, Medium, High risk)
+- Personalized recommendation messages
+- Restart assessment functionality
+- Share results feature
+
+This final version demonstrates the ability to design, develop, and present a functional mobile application using Android development principles.
+
+---
+
+## 10. Application Screens
+
+### Welcome Screen
+![Welcome](screenshots/welcome.png)
+
+### Questionnaire Screen
+![Questionnaire](screenshots/questionnaire.png)
+
+### Results Screen
+![Results](screenshots/results.png)
