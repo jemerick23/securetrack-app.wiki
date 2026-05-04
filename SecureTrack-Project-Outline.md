@@ -132,10 +132,10 @@ This final version demonstrates the ability to design, develop, and present a fu
 ## 10. Application Screens
 
 ### Welcome Screen
-![Welcome](../screenshots/welcome.png)
+![Welcome](https://raw.githubusercontent.com/jemerick23/securetrack-app/main/screenshots/welcome.png)
 
 ### Questionnaire Screen
-![Questionnaire](../screenshots/questionnaire.png)
+![Questionnaire](https://raw.githubusercontent.com/jemerick23/securetrack-app/main/screenshots/questionnaire.png)
 
 ### Results Screen
-![Results](../screenshots/results.png)
+![Results](https://raw.githubusercontent.com/jemerick23/securetrack-app/main/screenshots/results.png)
